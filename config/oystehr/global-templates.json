@@ -51536,6 +51536,11 @@
           },
           {
             "item": {
+              "reference": "#9817f585-456f-4dce-9245-22417b2bd620"
+            }
+          },
+          {
+            "item": {
               "reference": "#e70997bb-ff27-446e-bd18-93a9a8a45844"
             }
           },
@@ -51575,6 +51580,17 @@
                 "given": [
                   "placeholder"
                 ]
+              }
+            ]
+          },
+          {
+            "resourceType": "Encounter",
+            "id": "9817f585-456f-4dce-9245-22417b2bd620",
+            "status": "unknown",
+            "extension": [
+              {
+                "url": "reason-for-visit",
+                "valueString": "New injury"
               }
             ]
           },
