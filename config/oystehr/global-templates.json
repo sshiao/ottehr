@@ -51512,6 +51512,201 @@
         ]
       }
     },
+    "ANKLE_INJURY": {
+      "resource": {
+        "resourceType": "List",
+        "code": {
+          "coding": [
+            {
+              "system": "https://fhir.ottehr.com/CodeSystem/global-template-in-person",
+              "code": "default",
+              "version": "062c8923",
+              "display": "Global Template In-Person"
+            }
+          ]
+        },
+        "status": "current",
+        "mode": "working",
+        "title": "Ankle, Injury",
+        "entry": [
+          {
+            "item": {
+              "reference": "#eec7c91c-9b97-455b-aa61-dfaa85611318"
+            }
+          },
+          {
+            "item": {
+              "reference": "#e70997bb-ff27-446e-bd18-93a9a8a45844"
+            }
+          },
+          {
+            "item": {
+              "reference": "#f8ac647b-2d5a-452f-aaff-9e80c416b572"
+            }
+          },
+          {
+            "item": {
+              "reference": "#faa09fdc-63e7-46d4-8485-57f7f2cb1f79"
+            }
+          },
+          {
+            "item": {
+              "reference": "#da509021-e9e0-40de-b8f7-e4b9eda0107e"
+            }
+          },
+          {
+            "item": {
+              "reference": "#80f7c7e7-15d6-4d0d-ade7-aa006e7323c0"
+            }
+          },
+          {
+            "item": {
+              "reference": "#b5afb5f5-a9c0-4d52-b800-a509c09b252c"
+            }
+          }
+        ],
+        "contained": [
+          {
+            "resourceType": "Patient",
+            "id": "eec7c91c-9b97-455b-aa61-dfaa85611318",
+            "name": [
+              {
+                "family": "stub",
+                "given": [
+                  "placeholder"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "e70997bb-ff27-446e-bd18-93a9a8a45844",
+            "resourceType": "Condition",
+            "subject": {
+              "reference": "#eec7c91c-9b97-455b-aa61-dfaa85611318"
+            },
+            "note": [
+              {
+                "text": "### Constitutional\n\n- [ ] Reports Fever\n- [ ] Denies Fever\n- [ ] Reports Chills\n- [ ] Denies Chills\n- [ ] Reports Fatigue / malaise\n- [ ] Denies Fatigue / malaise\n\n### Musculoskeletal\n\n- [ ] Reports Joint Pain\n- [ ] Denies Join Pain\n- [ ] Reports Joint swelling\n- [ ] Denies Joint Swelling\n\n### Skin/Integumentary\n\n- [ ] Reports Bruising\n- [ ] Denies Bruising \n- [ ] Reports Redness\n- [ ] Denies Redness\n- [ ] Reports swelling \n- [ ] Denies  swelling \n\n### Neurologic\n\n- [ ] Reports Dizziness\n- [ ] Denies Dizziness\n- [ ] Reports Syncope\n- [ ] Denies Syncope\n- [ ] Reports Numbness\n- [ ] Denies Numbness\n- [ ] Reports Tingling\n- [ ] Denies Tingling\n- [ ] Reports Weakness\n- [ ] Denies Weakness"
+              }
+            ],
+            "meta": {
+              "tag": [
+                {
+                  "code": "ros",
+                  "system": "https://fhir.zapehr.com/r4/StructureDefinitions/ros"
+                }
+              ]
+            }
+          },
+          {
+            "id": "f8ac647b-2d5a-452f-aaff-9e80c416b572",
+            "resourceType": "Condition",
+            "subject": {
+              "reference": "#eec7c91c-9b97-455b-aa61-dfaa85611318"
+            },
+            "note": [
+              {
+                "text": "Specify if the injury is to the Right, Left, or Bilateral.\n\nNote if the injury resulted from inversion, eversion, direct trauma, a fall, or was sports-related.\n\n Indicate if the patient was able to bear weight after the injury (Yes/No)."
+              }
+            ],
+            "meta": {
+              "tag": [
+                {
+                  "code": "chief-complaint",
+                  "system": "https://fhir.zapehr.com/r4/StructureDefinitions/chief-complaint"
+                }
+              ]
+            }
+          },
+          {
+            "id": "faa09fdc-63e7-46d4-8485-57f7f2cb1f79",
+            "resourceType": "Condition",
+            "subject": {
+              "reference": "#eec7c91c-9b97-455b-aa61-dfaa85611318"
+            },
+            "note": [
+              {
+                "text": "Ankle injury  (select ) Left, Right, Bilateral"
+              }
+            ],
+            "meta": {
+              "tag": [
+                {
+                  "code": "history-of-present-illness",
+                  "system": "https://fhir.zapehr.com/r4/StructureDefinitions/history-of-present-illness"
+                }
+              ]
+            }
+          },
+          {
+            "id": "da509021-e9e0-40de-b8f7-e4b9eda0107e",
+            "resourceType": "ClinicalImpression",
+            "status": "completed",
+            "subject": {
+              "reference": "#eec7c91c-9b97-455b-aa61-dfaa85611318"
+            },
+            "summary": "The patient’s clinical presentation was evaluated using the Ottawa Ankle Rules to determine the necessity of radiographic imaging.\n\n[No Ottawa criteria met]: Patient is able to bear weight for four steps both immediately after the injury , and lacks bone tenderness at the posterior edges of the malleoli, the navicular, or the base of the 5th metatarsal. X-ray is not clinically indicated at this time.\n\n[Ottawa criteria present]: Due to [Inability to bear weight / Bone tenderness at malleolar zone / Bone tenderness at mid foot zone], an X-ray of the [Ankle / Foot] was ordered .",
+            "meta": {
+              "tag": [
+                {
+                  "code": "medical-decision",
+                  "system": "https://fhir.zapehr.com/r4/StructureDefinitions/medical-decision"
+                }
+              ]
+            }
+          },
+          {
+            "id": "80f7c7e7-15d6-4d0d-ade7-aa006e7323c0",
+            "resourceType": "Observation",
+            "subject": {
+              "reference": "#eec7c91c-9b97-455b-aa61-dfaa85611318"
+            },
+            "status": "final",
+            "note": [
+              {
+                "text": "Inspection of the affected ankle reveals [Swelling / No Swelling], [Ecchymosis / No Ecchymosis], and [Deformity / No Deformity]; the skin is [Intact / Not Intact]. Upon palpation, there is [Lateral Malleolus Tenderness / No Lateral Malleolus Tenderness], [Medial Malleolus Tenderness / No Medial Malleolus Tenderness], [Base of 5th Metatarsal Tenderness / No Base of 5th Metatarsal Tenderness], [Navicular Tenderness / No Navicular Tenderness], and [ATFL Tenderness / No ATFL Tenderness]. The Achilles tendon is [Intact / Not Intact]. Range of motion is [Full / Limited due to pain]"
+              }
+            ],
+            "code": {
+              "text": "Extremities comment"
+            },
+            "meta": {
+              "tag": [
+                {
+                  "code": "extremities-comment",
+                  "system": "https://fhir.zapehr.com/r4/StructureDefinitions/exam-observation-field"
+                }
+              ]
+            }
+          },
+          {
+            "id": "b5afb5f5-a9c0-4d52-b800-a509c09b252c",
+            "resourceType": "Observation",
+            "subject": {
+              "reference": "#eec7c91c-9b97-455b-aa61-dfaa85611318"
+            },
+            "status": "final",
+            "valueBoolean": false,
+            "note": [
+              {
+                "text": "The neurovascular status of the affected extremity is [Intact / Not Intact]."
+              }
+            ],
+            "code": {
+              "text": "Neurologic comment"
+            },
+            "meta": {
+              "tag": [
+                {
+                  "code": "neurologic-comment",
+                  "system": "https://fhir.zapehr.com/r4/StructureDefinitions/exam-observation-field"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
     "SPACER_181": {
       "resource": {
         "resourceType": "List",

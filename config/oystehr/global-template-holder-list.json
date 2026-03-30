@@ -297,6 +297,11 @@
             "item": {
               "reference": "List/#{ref/fhirResources/WORKERS_COMP/id}"
             }
+          },
+          {
+            "item": {
+              "reference": "List/#{ref/fhirResources/ANKLE_INJURY/id}"
+            }
           }
         ],
         "meta": {
